@@ -1,4 +1,4 @@
-# CGSpace URL Checker
+# URL Checker
 
 Tool to:
 - split multi-value URL columns
